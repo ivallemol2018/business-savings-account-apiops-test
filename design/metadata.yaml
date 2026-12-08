@@ -1,0 +1,23 @@
+api:
+  identifier: bs-savings-account-apiops-test-v1
+  name: API BS Savings Account Apiops Test V1
+  type: BS
+  ownerAppCode: UBAG
+  majorVersion: '1'
+  style: REST
+  exposure: internal
+  lifecyclePhase: ''
+  portal:
+    url: ''
+  repository:
+    name: business-savings-account-apiops-test
+    url: https://github.com/ivallemol2018/business-savings-account-apiops-test
+    changelogUrl: https://github.com/ivallemol2018/business-savings-account-apiops-test/releases
+standards:
+- name: BIAN
+  version: '13'
+  category: Estandar
+  implementationType: Federada
+  productName: Apiops Test
+  serviceDomains:
+  - name: Savings Account
